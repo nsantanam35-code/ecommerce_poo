@@ -1,0 +1,2 @@
+ampolleta|ampolleta|iluminaria|2000.0
+ferreteria|martillo|ferreteria|5000.0
